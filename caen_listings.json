@@ -2,10 +2,10 @@
  "tool": "48",
  "listings": [
   {
-   "id": 2032,
-   "label": "T1 BACOT 20M",
+   "id": 3040,
+   "label": "STUDIO BACOT 20M",
    "area": {
-    "min": 19.0,
+    "min": 18.0,
     "max": 31.0
    },
    "roomCount": 1,
@@ -15,8 +15,8 @@
     {
      "type": "alone",
      "rent": {
-      "min": 37510,
-      "max": 37510
+      "min": 37738,
+      "max": 37738
      }
     }
    ],
